@@ -14,6 +14,10 @@ This plugin is independent of Google, WordPress and Shopify. They do not make, s
    - **Live:** set up an MCP connector for Google Search Console in your AI app. Google Analytics, WordPress and Shopify are optional and make the answers more complete.
 3. Ask a question from the list below. If data is missing, the skill tells you what it needs.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Check the SEO of my site and give me a fix list."
