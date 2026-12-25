@@ -1,7 +1,7 @@
 {
   "name": "seo-site-audit-optimizer",
-  "displayName": "SEO Audit & Optimizer - Ryze AI",
-  "version": "1.0.0",
+  "displayName": "SEO Audit & Optimizer - Ryze",
+  "version": "1.0.1",
   "description": "SEO audit and SEO analysis from your own website data. Checks indexing and sitemaps, finds older pages that lose visits, titles and meta descriptions with a low CTR, topics for new pages and places for internal links, and writes a monthly SEO report. Each SEO skill names the dates, the numbers and what was not checked. Works with Search Console, Google Analytics, WordPress or Shopify data from an MCP connector that you choose, or with exported files. Saving a text needs your approval.",
   "author": {
     "name": "MediaRyze",
